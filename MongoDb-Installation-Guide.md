@@ -1,9 +1,11 @@
 # How to Install MongoDb on Ubuntu 16.04 
 
+This document covers steps to set up mongoDb on your local machine (for the project)
+
 **Follow those instructions :**
 https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04 
 
-**To execute mongodb in shell :**
+**execute mongodb in shell :**
      
    `mongo `
 
@@ -11,7 +13,7 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubunt
     
 `use neighbourhood`
 
-**Add one test doc** 
+**add one test doc** 
          
 `db.dbInfo.insert({"name" : "Neighbourhood"})` 
 
@@ -19,7 +21,7 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubunt
     
 `show dbs`
               
-**To create super user :** 
+**to create super user :** 
 
 `  use admin`
 
