@@ -1,6 +1,5 @@
-# How to Install MongoDb on Ubuntu 16.04 
 
-This document covers steps to set up mongoDb on your local machine (for the project)
+This document covers steps to set up mongoDb on your local machine Ubuntu 16.04 (for the project)
 
 **Follow those instructions :**
 https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04 
